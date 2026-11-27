@@ -128,7 +128,8 @@
     "level": 0
   },
   "drills": [
-    "common-call-recall"
+    "common-call-recall",
+    "common-call-branch"
   ],
   "firstCalls": [
     "このまま、ここで診ていて大丈夫でしょうか",

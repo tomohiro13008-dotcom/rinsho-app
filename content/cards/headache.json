@@ -160,7 +160,8 @@
     "level": 0
   },
   "drills": [
-    "headache-recall"
+    "headache-recall",
+    "headache-branch"
   ],
   "firstCalls": [
     "急に頭をバットで殴られたみたいに痛いと言っています",

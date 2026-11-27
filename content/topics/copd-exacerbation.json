@@ -110,7 +110,8 @@
     "acute-asthma",
     "acute-heart-failure",
     "icu-steroids",
-    "icu-inhaled"
+    "icu-inhaled",
+    "pneumothorax"
   ],
   "sources": [
     {

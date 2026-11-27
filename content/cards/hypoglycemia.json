@@ -120,7 +120,8 @@
     "level": 0
   },
   "drills": [
-    "hypoglycemia-recall"
+    "hypoglycemia-recall",
+    "hypoglycemia-branch"
   ],
   "firstCalls": [
     "冷や汗をかいて、ぼんやりしています",

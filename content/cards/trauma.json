@@ -170,7 +170,8 @@
     "level": 0
   },
   "drills": [
-    "trauma-recall"
+    "trauma-recall",
+    "trauma-branch"
   ],
   "firstCalls": [
     "交通事故の人が運ばれてきました。足から血が止まりません",

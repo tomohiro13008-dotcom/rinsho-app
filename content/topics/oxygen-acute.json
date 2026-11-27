@@ -95,7 +95,8 @@
     "acute-asthma",
     "copd-exacerbation",
     "co-poisoning",
-    "epiglottitis"
+    "epiglottitis",
+    "pneumothorax"
   ],
   "sources": [
     {

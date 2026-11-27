@@ -129,7 +129,8 @@
     "rrs-criteria",
     "open-fracture",
     "compartment-syndrome",
-    "burn"
+    "burn",
+    "pneumothorax"
   ],
   "sources": [
     {

@@ -148,7 +148,8 @@
     "level": 0
   },
   "drills": [
-    "agitation-recall"
+    "agitation-recall",
+    "agitation-branch"
   ],
   "firstCalls": [
     "夜になって点滴を抜こうとして、大声を出しています",

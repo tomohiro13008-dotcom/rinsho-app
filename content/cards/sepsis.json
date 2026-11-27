@@ -159,7 +159,8 @@
     "level": 0
   },
   "drills": [
-    "sepsis-recall"
+    "sepsis-recall",
+    "sepsis-sequence"
   ],
   "firstCalls": [
     "熱が出て、血圧が80台です",
