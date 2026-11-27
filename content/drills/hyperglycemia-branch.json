@@ -1,0 +1,10 @@
+{
+  "$comment": "AI下書き（2026-11-27）。カードの本文から作った（新しい根拠は使っていない）。本人の照合前。",
+  "id": "hyperglycemia-branch",
+  "cardId": "hyperglycemia",
+  "kind": "branch",
+  "prompt": "DKAを疑い、Kが3.2。インスリンを始める？",
+  "answer": "始めない。先にKを補い、3.5以上になってからインスリン。輸液は先に始める",
+  "why": "インスリンでKが細胞に入り、さらに下がって不整脈を起こす。",
+  "targetSeconds": 10
+}

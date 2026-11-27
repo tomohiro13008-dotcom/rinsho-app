@@ -123,7 +123,8 @@
     "level": 0
   },
   "drills": [
-    "headinjury-recall"
+    "headinjury-recall",
+    "headinjury-branch"
   ],
   "firstCalls": [
     "夜中にトイレで転んで、頭を打ったようです",

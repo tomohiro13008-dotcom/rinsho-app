@@ -130,7 +130,8 @@
     "level": 0
   },
   "drills": [
-    "hyperglycemia-recall"
+    "hyperglycemia-recall",
+    "hyperglycemia-branch"
   ],
   "firstCalls": [
     "血糖が500を超えていて、ぐったりしています",

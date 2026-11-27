@@ -121,13 +121,16 @@
   "cards": [
     "trauma"
   ],
-  "drugs": [],
+  "drugs": [
+    "tranexamic-acid-iv"
+  ],
   "related": [
     "head-injury",
     "rrs-criteria",
     "open-fracture",
     "compartment-syndrome",
-    "burn"
+    "burn",
+    "pneumothorax"
   ],
   "sources": [
     {
